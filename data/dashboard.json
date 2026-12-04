@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-04T08:13:20.023Z",
+    "lastUpdated": "2026-12-04T21:17:38.581Z",
     "currentGameweek": 38,
     "leagueName": "FC Driegangendiner",
     "season": "2025-26",
@@ -9452,6 +9452,42 @@
       "playerOutId": 569,
       "type": "free_agent",
       "result": "accepted"
+    },
+    {
+      "id": 24726482,
+      "gameweek": 14,
+      "managerName": "Unknown",
+      "leagueEntryId": 1960,
+      "playerIn": "Matheus N.",
+      "playerInId": 389,
+      "playerOut": "Mykolenko",
+      "playerOutId": 233,
+      "type": "waiver",
+      "result": "accepted"
+    },
+    {
+      "id": 24726483,
+      "gameweek": 14,
+      "managerName": "Unknown",
+      "leagueEntryId": 1960,
+      "playerIn": "F.Kadıoğlu",
+      "playerInId": 113,
+      "playerOut": "Colwill",
+      "playerOutId": 149,
+      "type": "waiver",
+      "result": "accepted"
+    },
+    {
+      "id": 25308386,
+      "gameweek": 14,
+      "managerName": "Unknown",
+      "leagueEntryId": 5482,
+      "playerIn": "Justin",
+      "playerInId": 332,
+      "playerOut": "Robertson",
+      "playerOutId": 502,
+      "type": "free_agent",
+      "result": "accepted"
     }
   ],
   "draftPicks": [
@@ -15436,7 +15472,7 @@
     ]
   },
   "draftXPL": {
-    "lastUpdated": "2026-12-04T08:13:19.414Z",
+    "lastUpdated": "2026-12-04T21:17:37.814Z",
     "season": "2025",
     "plMatchday": 38,
     "managerProfiles": [
