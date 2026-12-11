@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-10T23:41:10.774Z",
+    "lastUpdated": "2026-12-11T15:58:36.790Z",
     "currentGameweek": 38,
     "leagueName": "FC Driegangendiner",
     "season": "2025-26",
@@ -9536,6 +9536,30 @@
       "playerOutId": 125,
       "type": "free_agent",
       "result": "accepted"
+    },
+    {
+      "id": 25504796,
+      "gameweek": 15,
+      "managerName": "Unknown",
+      "leagueEntryId": 5482,
+      "playerIn": "Ajer",
+      "playerInId": 87,
+      "playerOut": "Justin",
+      "playerOutId": 332,
+      "type": "waiver",
+      "result": "accepted"
+    },
+    {
+      "id": 25687885,
+      "gameweek": 15,
+      "managerName": "Unknown",
+      "leagueEntryId": 1960,
+      "playerIn": "Brobbey",
+      "playerInId": 552,
+      "playerOut": "Isidor",
+      "playerOutId": 553,
+      "type": "waiver",
+      "result": "accepted"
     }
   ],
   "draftPicks": [
@@ -15520,7 +15544,7 @@
     ]
   },
   "draftXPL": {
-    "lastUpdated": "2026-12-10T23:41:10.273Z",
+    "lastUpdated": "2026-12-11T15:58:36.164Z",
     "season": "2025",
     "plMatchday": 38,
     "managerProfiles": [
